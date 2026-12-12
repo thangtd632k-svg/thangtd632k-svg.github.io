@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Dịch Tài Liệu – dịch tài liệu kỹ thuật từ ảnh",
+  "short_name": "Dịch Tài Liệu",
+  "description": "Chụp ảnh trang tài liệu kỹ thuật, dịch sang tiếng Việt bằng Gemini, xuất file Word song ngữ và hỏi đáp trên tài liệu.",
+  "lang": "vi",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f9",
+  "theme_color": "#1f3a5f",
+  "categories": ["productivity", "utilities", "business"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
