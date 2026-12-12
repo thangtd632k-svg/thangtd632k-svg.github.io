@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.thangtd632k_svg.dichtailieu",
+        "sha256_cert_fingerprints": ["38:AE:A6:23:8A:63:81:8D:A2:1E:8A:1E:14:A5:43:D5:6F:AB:79:CD:A2:88:49:79:96:1F:F5:89:25:AE:28:41"]
+      }
+    }]
