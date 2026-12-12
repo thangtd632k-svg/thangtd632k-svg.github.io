@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f3a5f">
+<meta name="description" content="Dịch tài liệu kỹ thuật từ ảnh chụp bằng Gemini API">
+<title>Dịch Tài Liệu</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <button id="btnBack" class="icon-btn" aria-label="Quay lại" hidden>&#8592;</button>
+  <h1 id="title">Dịch Tài Liệu</h1>
+  <span id="queuePill" class="pill" hidden></span>
+  <button id="btnSettings" class="icon-btn" aria-label="Cài đặt">&#9881;</button>
+</header>
+
+<main id="view"><p class="muted center pad">Đang khởi động...</p></main>
+
+<div id="busy" hidden><div class="busy-card"><div class="spinner"></div><div id="busyText">Đang xử lý...</div></div></div>
+<div id="toast" hidden></div>
+<div id="modal" hidden><div class="modal-card" id="modalCard"></div></div>
+<div id="viewer" hidden>
+  <div class="viewer-scroll" id="viewerScroll"><img id="viewerImg" alt="Ảnh trang gốc"></div>
+  <div class="viewer-tools">
+    <button data-z="-" aria-label="Thu nhỏ">&#8722;</button>
+    <button data-z="fit">Vừa màn hình</button>
+    <button data-z="+" aria-label="Phóng to">+</button>
+    <button data-z="close" aria-label="Đóng">&#10005;</button>
+  </div>
+</div>
+
+<input type="file" id="fileCamera" accept="image/*" capture="environment" hidden>
+<input type="file" id="fileGallery" accept="image/*" multiple hidden>
+<input type="file" id="fileBackup" accept=".json,application/json" hidden>
+
+<div id="cropper" hidden>
+  <div class="crop-title" id="cropTitle"></div>
+  <div class="crop-stage" id="cropStage"><canvas id="cropCanvas"></canvas></div>
+  <canvas id="cropLoupe" width="132" height="132" hidden></canvas>
+  <div class="crop-tools">
+    <button data-c="auto">Tự nhận</button>
+    <button data-c="full">Toàn ảnh</button>
+    <button data-c="cancel">Huỷ</button>
+    <button data-c="apply" class="ok">Áp dụng</button>
+  </div>
+</div>
+
+<script src="imgproc.js" defer></script>
+<script src="mathtex.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
